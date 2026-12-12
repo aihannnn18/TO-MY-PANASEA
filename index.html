@@ -6,10 +6,10 @@
 <title>Happy Birthday 💌</title>
 <link href="https://fonts.googleapis.com/css2?family=Pinyon+Script&family=Jost:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
-:root{--red:#7a0a14;--dark:#3d0409;--cream:#f4ecd8;--gold:#d9b26a;--wax:#b3121f}
+:root{--red:#a3154f;--dark:#5c0a2e;--cream:#fff5f9;--gold:#ffd6e7;--wax:#d81b60}
 *{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent}
 html,body{height:100%;overflow:hidden;background:var(--dark);font-family:'Jost',sans-serif;color:var(--cream)}
-body{background:radial-gradient(ellipse at center,#8e0f1b 0%,#5a0710 60%,#2e0307 100%)}
+body{background:radial-gradient(ellipse at center,#f06292 0%,#c2185b 60%,#7b1247 100%)}
 #stars{position:fixed;inset:0;pointer-events:none}
 .star{position:absolute;color:var(--gold);animation:tw 3s infinite ease-in-out}
 @keyframes tw{50%{opacity:.2;transform:scale(.6)}}
@@ -20,19 +20,19 @@ body{background:radial-gradient(ellipse at center,#8e0f1b 0%,#5a0710 60%,#2e0307
 h1.script{font-size:clamp(36px,8vw,64px);margin-bottom:28px}
 .hint{font-family:'Pinyon Script',cursive;font-size:22px;margin-top:26px;opacity:.9}
 /* amplop */
-.env{position:relative;width:min(320px,80vw);height:min(210px,52vw);background:#f1e9d3;border-radius:6px;box-shadow:0 14px 30px #0008;cursor:pointer;transition:transform .3s}
+.env{position:relative;width:min(320px,80vw);height:min(210px,52vw);background:#fff0f5;border-radius:6px;box-shadow:0 14px 30px #0008;cursor:pointer;transition:transform .3s}
 .env:hover{transform:scale(1.04)}
 .env:before{content:"";position:absolute;inset:0;background:linear-gradient(to bottom right,transparent 49.5%,#0000000d 50%) 0 0/50% 100% no-repeat,linear-gradient(to bottom left,transparent 49.5%,#0000000d 50%) 100% 0/50% 100% no-repeat}
-.flap{position:absolute;left:0;top:0;width:100%;height:58%;background:#e9dfc4;clip-path:polygon(0 0,100% 0,50% 100%);transform-origin:top;transition:transform .8s}
-.seal{position:absolute;left:50%;top:50%;width:54px;height:54px;margin:-27px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#e0303c,var(--wax) 55%,#6e0710);box-shadow:0 3px 8px #0007;display:grid;place-items:center;font-size:22px;z-index:2;transition:.5s}
+.flap{position:absolute;left:0;top:0;width:100%;height:58%;background:#ffe0ec;clip-path:polygon(0 0,100% 0,50% 100%);transform-origin:top;transition:transform .8s}
+.seal{position:absolute;left:50%;top:50%;width:54px;height:54px;margin:-27px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#ff6fa5,var(--wax) 55%,#8e0f46);box-shadow:0 3px 8px #0007;display:grid;place-items:center;font-size:22px;z-index:2;transition:.5s}
 .env.open .flap{transform:rotateX(180deg)}
 .env.open .seal{opacity:0;transform:scale(2)}
 /* kartu */
 .card-wrap{position:relative;width:min(340px,88vw);height:340px}
 .item{position:absolute;box-shadow:0 8px 18px #0007}
 .pol{background:#fff;padding:6px 6px 22px;color:#333}
-.pol .ph,.pol img{width:100%;height:100%;display:block;object-fit:cover;background:linear-gradient(135deg,#c8a0a0,#8a5a60)}
-.paper{left:50%;top:70px;width:200px;margin-left:-100px;background:#f7f0e0;color:#7a0a14;padding:20px 10px;transform:rotate(-3deg);clip-path:polygon(0 4%,10% 0,22% 4%,35% 0,50% 3%,65% 0,80% 4%,92% 0,100% 3%,100% 100%,0 100%)}
+.pol .ph,.pol img{width:100%;height:100%;display:block;object-fit:cover;background:linear-gradient(135deg,#f8bbd0,#d17a9c)}
+.paper{left:50%;top:70px;width:200px;margin-left:-100px;background:#fff3f8;color:#a3154f;padding:20px 10px;transform:rotate(-3deg);clip-path:polygon(0 4%,10% 0,22% 4%,35% 0,50% 3%,65% 0,80% 4%,92% 0,100% 3%,100% 100%,0 100%)}
 .paper b{font-family:'Pinyon Script',cursive;font-size:36px;font-weight:400;display:block;line-height:1}
 .paper small{letter-spacing:2px;font-size:11px}
 .fl{position:absolute;font-size:34px;animation:fl 4s infinite ease-in-out}
@@ -50,13 +50,13 @@ h1.script{font-size:clamp(36px,8vw,64px);margin-bottom:28px}
 .gal .pol:hover{transform:scale(1.12) rotate(0)!important;z-index:5}
 .gal .pol i{position:absolute;bottom:3px;left:0;right:0;font:20px 'Pinyon Script';font-style:normal}
 /* playlist */
-.player{display:flex;gap:16px;align-items:center;background:#141414;border-radius:16px;padding:18px;width:min(420px,92vw);box-shadow:0 12px 30px #000a}
+.player{display:flex;gap:16px;align-items:center;background:#2a0f1c;border-radius:16px;padding:18px;width:min(420px,92vw);box-shadow:0 12px 30px #000a}
 .disc{flex:none;width:110px;height:110px;border-radius:50%;background:repeating-radial-gradient(#111 0 3px,#1c1c1c 4px 5px);display:grid;place-items:center;border:2px solid #000}
-.disc div{width:46px;height:46px;border-radius:50%;background:radial-gradient(#b3121f,#6e0710)}
+.disc div{width:46px;height:46px;border-radius:50%;background:radial-gradient(#ff6fa5,#c2185b)}
 .disc.spin{animation:sp 4s linear infinite}
 @keyframes sp{to{transform:rotate(360deg)}}
 .pi{text-align:left;font-size:13px}.pi b{font-size:15px}
-.pb{margin-top:10px;width:34px;height:34px;border-radius:50%;border:0;background:#c4182a;color:#fff;cursor:pointer;font-size:14px}
+.pb{margin-top:10px;width:34px;height:34px;border-radius:50%;border:0;background:#e91e78;color:#fff;cursor:pointer;font-size:14px}
 .neon{margin-top:26px;font-size:46px;color:#9fd8ff;text-shadow:0 0 8px #4ab0ff,0 0 20px #2a7fff}
 /* journey */
 .tl{max-width:360px;max-height:70vh;overflow:auto;text-align:left;border-left:2px solid var(--gold);padding-left:18px}
@@ -65,7 +65,7 @@ h1.script{font-size:clamp(36px,8vw,64px);margin-bottom:28px}
 .tl b{color:var(--gold);font-size:13px}
 .big{font-size:clamp(46px,14vw,80px);font-family:'Pinyon Script';color:var(--gold)}
 .gift{font-size:100px;cursor:pointer;transition:.3s;background:none;border:0}.gift:hover{transform:scale(1.1) rotate(-5deg)}
-.msg{max-width:360px;line-height:1.7;font-size:17px;background:#f7f0e0;color:#5a0710;padding:22px;border-radius:6px;box-shadow:0 10px 24px #0008}
+.msg{max-width:360px;line-height:1.7;font-size:17px;background:#fff3f8;color:#8e1048;padding:22px;border-radius:6px;box-shadow:0 10px 24px #0008}
 .conf{position:fixed;top:-20px;font-size:24px;animation:cf 3s linear forwards;pointer-events:none;z-index:20}
 @keyframes cf{to{transform:translateY(110vh) rotate(540deg)}}
 </style>
@@ -158,9 +158,9 @@ h1.script{font-size:clamp(36px,8vw,64px);margin-bottom:28px}
 <script>
 /* ===== EDIT BAGIAN INI ===== */
 const CFG={
-  nama:"Rina",
-  dari:"Budi",
-  tglLahir:"05-20",            // bulan-tanggal
+  nama:"Zaskia Nadin Dinia",
+  dari:"aihantuy",
+  tglLahir:"01-19-2008",            // bulan-tanggal
   mulaiBersama:"2023-02-14",   // tanggal jadian / kenal
   jumlahFoto:6,                // foto/1.jpg ... foto/6.jpg
   captionFoto:["pelukan kita","jalan-jalan","senyummu","petualangan","malam spesial","random day"],
