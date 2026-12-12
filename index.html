@@ -52,7 +52,7 @@ h1.script{font-size:clamp(36px,8vw,64px);margin-bottom:28px}
 /* playlist */
 .player{display:flex;gap:16px;align-items:center;background:#2a0f1c;border-radius:16px;padding:18px;width:min(420px,92vw);box-shadow:0 12px 30px #000a}
 .disc{flex:none;width:110px;height:110px;border-radius:50%;background:repeating-radial-gradient(#111 0 3px,#1c1c1c 4px 5px);display:grid;place-items:center;border:2px solid #000}
-.disc div{width:46px;height:46px;border-radius:50%;background:radial-gradient(#ff6fa5,#c2185b)}
+.disc div{width:62px;height:62px;border-radius:50%;background:radial-gradient(#ff6fa5,#c2185b);overflow:hidden;border:2px solid #000}.disc img{width:100%;height:100%;object-fit:cover;display:block}
 .disc.spin{animation:sp 4s linear infinite}
 @keyframes sp{to{transform:rotate(360deg)}}
 .pi{text-align:left;font-size:13px}.pi b{font-size:15px}
@@ -116,7 +116,7 @@ h1.script{font-size:clamp(36px,8vw,64px);margin-bottom:28px}
 <section class="scene" id="s-playlist">
   <button class="back" onclick="go('s-menu')">BACK ›</button>
   <div class="player">
-    <div class="disc" id="disc"><div></div></div>
+    <div class="disc" id="disc"><div><img src="foto/playlist.jpg" alt="" onerror="this.remove()"></div></div>
     <div class="pi"><b>Hanya Untuk-Mu</b><br><span id="pl-sub"></span><br><button class="pb" id="pbtn">▶</button> PLAYLIST</div>
   </div>
   <div class="neon">♪ ♫ ♪</div>
@@ -133,8 +133,8 @@ h1.script{font-size:clamp(36px,8vw,64px);margin-bottom:28px}
 <section class="scene" id="s-moment">
   <button class="back" onclick="go('s-menu')">BACK ›</button>
   <h1 class="script">Our Moment</h1>
-  <div class="big" id="days">0</div>
-  <p>hari bersama sejak <span id="since"></span></p>
+  <div class="big" id="days">389</div>
+  <p>hari bersama sejak 17 Agustus 2026<span id="since"></span></p>
 </section>
 
 <!-- VOICE -->
@@ -159,15 +159,15 @@ h1.script{font-size:clamp(36px,8vw,64px);margin-bottom:28px}
 /* ===== EDIT BAGIAN INI ===== */
 const CFG={
   nama:"Zaskia Nadin Dinia",
-  dari:"ur Panasea",
+  dari:"aihanntuy",
   tglLahir:"01.19.2008",            // bulan-tanggal
-  mulaiBersama:"2026-17-08",   // tanggal jadian / kenal
+  mulaiBersama:"2026-08-17",   // tanggal jadian / kenal
   jumlahFoto:6,                // foto/1.jpg ... foto/6.jpg
   captionFoto:["about u","about u","about u","about u","about u","about u"],
   journey:[
-    ["14 Feb 2023","Pertama kali kita resmi bersama."],
-    ["Juli 2023","Liburan pertama kita ke pantai."],
-    ["Des 2024","Ulang tahun pertama yang kita rayakan."],
+    ["17 Agt 2026","Pertama kali kita resmi bersama."],
+    ["Juli 2026","Liburan pertama kita ke pantai."],
+    ["Des 2026","Ulang tahun pertama yang kita rayakan."],
     ["Hari ini","Dan aku masih ingin ada di cerita ini."]
   ],
   pesan:"Selamat ulang tahun, sayang! Terima kasih sudah jadi rumah paling nyaman buatku. Semoga semua doa dan mimpimu terkabul. I love you. 💌"
