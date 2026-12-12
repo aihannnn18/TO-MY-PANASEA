@@ -159,7 +159,7 @@ h1.script{font-size:clamp(36px,8vw,64px);margin-bottom:28px}
 /* ===== EDIT BAGIAN INI ===== */
 const CFG={
   nama:"Zaskia Nadin Dinia",
-  dari:"aihantuy",
+  dari:"ur Panasea",
   tglLahir:"01-19-2008",            // bulan-tanggal
   mulaiBersama:"2026-17-08",   // tanggal jadian / kenal
   jumlahFoto:6,                // foto/1.jpg ... foto/6.jpg
@@ -196,7 +196,7 @@ const d0=new Date(CFG.mulaiBersama);$('days').textContent=Math.floor((Date.now()
 $('since').textContent=d0.toLocaleDateString('id-ID',{day:'numeric',month:'long',year:'numeric'});
 // gift
 $('giftbtn').onclick=()=>{$('giftbtn').style.display='none';$('gh').style.display='none';$('msg').style.display='block';$('msg').textContent=CFG.pesan;
- for(let i=0;i<40;i++){const c=document.createElement('span');c.className='conf';c.textContent=['🎉','✨','❤️','🌸'][i%4];
+ for(let i=0;i<40;i++){const c=document.createElement('span');c.className='conf';c.textContent=['🎉','🎀','💗','🙀'][i%4];
  c.style.left=Math.random()*100+'%';c.style.animationDelay=Math.random()*1.5+'s';document.body.appendChild(c);setTimeout(()=>c.remove(),5000)}};
 </script>
 </body>
